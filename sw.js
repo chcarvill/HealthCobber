@@ -4,12 +4,13 @@
 // offline; everything else (your food/avoid/body data) lives in
 // localStorage/IndexedDB via the sync flow already in app.js, not here.
 
-const CACHE_NAME = "healthcobber-shell-v2";
+const CACHE_NAME = "healthcobber-shell-v3";
 const APP_SHELL = [
   "./",
   "./index.html",
   "./app.js",
   "./sync.js",
+  "./exercise.js",
   "./manifest.json",
   "./icon192.png",
   "./icon512.png"
